@@ -8,6 +8,7 @@
 - Contrary to what my profile picture indicates, I'm a **human**, not a cat!
 
 # Some of my projects:
+- **Dungeon Tools:** I made an initiative tracker website for Dungeons and Dragons where users can create and sort initiative trackers, and take and save notes. This website was written with JavaScript for client-side logic and PHP for server-side processing with a PostgreSQL database
 - **Generative AI Evaluation Dashboard:** I worked with 2nd Order solutions through ML@UVA to build an dashboard to compare LLM performance (using metrics such as ROUGE, BLEU, BERTScore, ChrF) and display the results through interactive data visualizations.
 - **AIRDROBE:** I developed a Django-based website for UVA students to swap, borrow and rate clothes. This website was my CS 3240 final project!
 - **Eggs by the Dozen, A New Approach to Parasite Egg Detection:** I created a rules-based computer vision algorithm in to automate the process of calculating a ruminant's fecal egg count.
